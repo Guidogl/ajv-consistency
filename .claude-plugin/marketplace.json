@@ -1,0 +1,22 @@
+{
+  "name": "ajv-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Ajv 8 code \u2014 dialect-matched imports, compile-once validators, ajv-formats wired in, errors copied before the next call.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ajv-consistency",
+      "description": "Write and review Ajv 8 code \u2014 dialect-matched imports, compile-once validators, ajv-formats wired in, errors copied before the next call.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
